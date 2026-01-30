@@ -35,8 +35,8 @@ ENV/
 .env
 .env.local
 
-# Data files
-data/
+# Data files (root level only, not core/data/)
+/data/
 *.db
 *.sqlite
 *.jsonl
